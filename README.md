@@ -94,7 +94,7 @@ class Program
 
 ## 📫 Connect with me
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff)](https://github.com/miladified)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/miladified)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/miladdn)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=fff)](https://www.instagram.com/miladified)
 [![Tolisa](https://img.shields.io/badge/Website-tolisa.org-111?logo=vercel&logoColor=fff)](https://tolisa.org)
 
